@@ -116,11 +116,15 @@ Steps say what the user does and what must hold for an assistive-technology user
 - No fixtures in steps: no emails, passwords, names, dates or card numbers. Write "enter a valid email". The product's own addresses are fine.
 - Write the name, description and steps in the product's language. Read the page's `lang` and headline. `.com.tr` or `/tr/` is Turkish. Ask once when unclear.
 
+- Route by outcome, not by where the interface keeps the control today: "Reach Order history", never "in the left menu click Order history". A step that names a container (menu, header, card grid) breaks the journey at the next redesign; the destination does not.
+- Route through the page the run finds, not the page you explored: the tester navigates by what exists when it starts.
+
 | Brittle | Outcome |
 |---|---|
 | Press Alt+Down to open combobox | Open the term selector via keyboard |
 | Verify aria-expanded flips to true | Verify the open or closed state is conveyed to a screen-reader user |
 | Verify aria-live region updates | Verify the calculated result is conveyed to a screen-reader user, by announcement or focus move, not silence |
+| In the left menu, click Order history | Reach Order history by the page's own navigation |
 
 ## Output
 
