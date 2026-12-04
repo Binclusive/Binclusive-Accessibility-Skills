@@ -1,0 +1,5 @@
+interface:
+# generated:interface:begin
+  display_name: "Define Accessibility Requirements"
+  short_description: "Turn product requirements into accessibility tasks"
+# generated:interface:end

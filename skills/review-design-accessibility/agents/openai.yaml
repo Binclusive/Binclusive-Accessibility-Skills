@@ -1,0 +1,5 @@
+interface:
+# generated:interface:begin
+  display_name: "Review Design Accessibility"
+  short_description: "Review UI designs and create accessibility checklists"
+# generated:interface:end

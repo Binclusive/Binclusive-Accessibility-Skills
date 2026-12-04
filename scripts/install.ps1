@@ -9,7 +9,7 @@ $ErrorActionPreference = "Stop"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Root = Split-Path -Parent $ScriptDir
 # generated:skills:begin
-$SkillNames = @("accessibility-runtime-journey-creator", "accessibility-test-journey-creator", "aftertestvalidation", "audit-accessibility", "audit-runtime-accessibility", "fix-accessibility", "map-project", "onboard-binclusive-cli", "shopify-theme-audit")
+$SkillNames = @("accessibility-runtime-journey-creator", "accessibility-test-journey-creator", "aftertestvalidation", "audit-accessibility", "audit-runtime-accessibility", "define-accessibility-requirements", "fix-accessibility", "map-project", "onboard-binclusive-cli", "review-design-accessibility", "shopify-theme-audit")
 # generated:skills:end
 
 function Copy-SkillSet {

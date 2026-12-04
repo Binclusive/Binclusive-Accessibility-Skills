@@ -20,9 +20,11 @@ The installed commands are:
 - `/aftertestvalidation`
 - `/audit-accessibility`
 - `/audit-runtime-accessibility`
+- `/define-accessibility-requirements`
 - `/fix-accessibility`
 - `/map-project`
 - `/onboard-binclusive-cli`
+- `/review-design-accessibility`
 - `/shopify-theme-audit`
 <!-- generated:commands:end -->
 
