@@ -18,15 +18,23 @@ Codebase auditing is only one part of a complete accessibility process. Accessib
 - `aftertestvalidation`: Validate a reported accessibility fix in a live web, Android or iOS app from Excel, PDF, text or a Binclusive ticket.
 - `audit-accessibility`: Audit React, Next.js, Angular, React Native, Expo, ASP.NET, ASPX/Web Forms, WordPress themes or plugins (PHP, classic, block, hybrid, public, admin, or editor UI), SwiftUI, UIKit, native Android, Flutter, or Python accessibility from a prior Binclusive project map.
 - `audit-runtime-accessibility`: Audit a live web page or user-provided browser flow through a connected Chrome, external browser extension, or harness browser.
+- `define-accessibility-requirements`: Extract UI accessibility requirements from PRDs, business requirements documents, user stories, and acceptance criteria for product managers and business analysts.
 - `fix-accessibility`: Fix accessibility tasks from Binclusive accessibility-todo.md with user-guided selection and verification across supported web, WordPress theme/PHP, mobile, native, Flutter, and Python projects.
 - `map-project`: Map a React, Next.js, Angular, React Native, Expo, ASP.NET, ASPX/Web Forms, WordPress theme or plugin (PHP, classic, block, hybrid, public, admin, or editor UI), SwiftUI, UIKit, native Android, or Flutter codebase for accessibility auditing.
 - `onboard-binclusive-cli`: Configure and verify the Binclusive CLI for a project, then run either the recommended dashboard-connected CI scan or a local-only scan.
+- `review-design-accessibility`: Review UI designs and produce per-element accessibility checklists for developer handoff.
 - `shopify-theme-audit`: Audit Shopify Online Store themes for accessibility from Liquid, JSON templates, sections, snippets, assets, config, and locale files.
 <!-- generated:skills:end -->
 
 Canonical skill files live in `skills/<skill-name>/SKILL.md`.
 
 The skill lists in this README, the adapters, the install scripts and the `display_name` and `short_description` in each `agents/openai.yaml` are generated from each `SKILL.md` frontmatter (`name`, `description` and `metadata`). After you edit one of those, run `node scripts/generate-skill-copies.mjs`; CI runs it with `--check` and fails when a generated file differs.
+
+## Design and Product Handoff
+
+- Run `review-design-accessibility` on a Figma design, artifact, or screenshot to generate a per-element checklist. The project default is `Binclusive-auditing/design-accessibility-checklist.md`. When the review identifies components, `Binclusive-auditing/projectdesign.md` records design variants, requirements, and links to the source-code map where available.
+- Run `define-accessibility-requirements` on a PRD or user stories to produce `Binclusive-auditing/accessibility-requirements.md` with source references, developer tasks, and testable acceptance criteria. Cross-reference the design checklist when available.
+- Both workflows can run before CLI onboarding. The design skill can propose a mandatory project instruction for future UI design work and installs it with project-specific approval.
 
 ## Supported Audit Targets
 
@@ -127,9 +135,11 @@ $accessibility-test-journey-creator
 $aftertestvalidation
 $audit-accessibility
 $audit-runtime-accessibility
+$define-accessibility-requirements
 $fix-accessibility
 $map-project
 $onboard-binclusive-cli
+$review-design-accessibility
 $shopify-theme-audit
 ```
 <!-- generated:codex-invocations:end -->
@@ -145,9 +155,11 @@ Invoke skills explicitly with:
 /aftertestvalidation
 /audit-accessibility
 /audit-runtime-accessibility
+/define-accessibility-requirements
 /fix-accessibility
 /map-project
 /onboard-binclusive-cli
+/review-design-accessibility
 /shopify-theme-audit
 ```
 <!-- generated:claude-invocations:end -->
@@ -258,9 +270,11 @@ skills/
   aftertestvalidation/
   audit-accessibility/
   audit-runtime-accessibility/
+  define-accessibility-requirements/
   fix-accessibility/
   map-project/
   onboard-binclusive-cli/
+  review-design-accessibility/
   shopify-theme-audit/
 adapters/
   claude-code/

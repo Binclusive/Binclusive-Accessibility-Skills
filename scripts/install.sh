@@ -36,7 +36,7 @@ esac
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 # generated:skills:begin
-SKILLS=(accessibility-runtime-journey-creator accessibility-test-journey-creator aftertestvalidation audit-accessibility audit-runtime-accessibility fix-accessibility map-project onboard-binclusive-cli shopify-theme-audit)
+SKILLS=(accessibility-runtime-journey-creator accessibility-test-journey-creator aftertestvalidation audit-accessibility audit-runtime-accessibility define-accessibility-requirements fix-accessibility map-project onboard-binclusive-cli review-design-accessibility shopify-theme-audit)
 # generated:skills:end
 
 copy_skill_set() {

@@ -19,6 +19,9 @@
       "path": "../../skills/audit-runtime-accessibility/SKILL.md"
     },
     {
+      "path": "../../skills/define-accessibility-requirements/SKILL.md"
+    },
+    {
       "path": "../../skills/fix-accessibility/SKILL.md"
     },
     {
@@ -26,6 +29,9 @@
     },
     {
       "path": "../../skills/onboard-binclusive-cli/SKILL.md"
+    },
+    {
+      "path": "../../skills/review-design-accessibility/SKILL.md"
     },
     {
       "path": "../../skills/shopify-theme-audit/SKILL.md"

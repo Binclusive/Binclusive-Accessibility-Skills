@@ -1,0 +1,27 @@
+---
+name: review-design-accessibility
+description: Review UI designs and produce per-element accessibility checklists for developer handoff. Use for Figma files or prototypes, Claude Artifacts, design exports, screenshots, and UI mockups when a designer or implementer needs accessibility annotations, interaction requirements, or a projectdesign.md component map. For business documents use define-accessibility-requirements.
+metadata:
+  display_name: "Review Design Accessibility"
+  short_description: "Review UI designs and create accessibility checklists"
+---
+
+# Review Design Accessibility
+
+Use WCAG 2.2 AA (A and AA) for web by default and honor an explicitly supplied baseline. Record platform and scope; when unknown, state the assumption and keep platform-dependent semantics open. For native designs, use WCAG criteria as applicable to non-web software via [WCAG2ICT](https://www.w3.org/TR/wcag2ict/) and express semantics in the platform's accessibility API. See [review matrix](references/review-matrix.md).
+
+1. Identify the supplied screens, flows, design revision, states and viewport. Use a connected Figma tool for the specified frames or nodes when available. For a Claude Artifact use the supplied preview, accessible link, export, or source. For screenshots record the filename and annotated region. If a source is inaccessible, use any supplied evidence and request the minimum missing export or access. Record covered, missing and out-of-scope screens/states. Read available product requirements and the relevant existing project/design map for the target scope.
+2. Inventory every meaningful in-scope element, including non-interactive content and feedback. Group repeated design-system components under a shared stable ID and list their instances, state variants and exceptions. Review element, screen and complete-flow requirements against the applicable criteria. Check the full A/AA criteria list for applicability and keep unresolved coverage visible.
+3. For each applicable check, write an actionable requirement and a reproducible acceptance check with conditions, user action and observable outcome. Include source locator, WCAG criterion and level or guidance label, applicable platform/state, evidence status and the verification method. Mark visual observations, design-specified behavior, design gaps, and implementation verification separately. Screenshot pixels can support visual findings but cannot prove font units, target hitbox, semantic attributes, keyboard behavior, or announcements. Distinguish prototype behavior from shipped behavior. Record an owner or open design decision only when known or explicitly proposed.
+4. Deliver to the user's chosen file or tracker. If unspecified and a target project exists, use `<project-root>/Binclusive-auditing/design-accessibility-checklist.md`; reuse the onboarding folder if present and create it when needed without running onboarding. Without a project or requested destination, return Markdown in the conversation. For a tracker, use its connected tools only with authorization to create/update items and a known project; deduplicate by requirement ID and report returned IDs. Otherwise give a local or inline draft. Never imply tracker delivery succeeded without confirmation.
+5. When the review yields component analysis and a target project is available, create or update `<project-root>/Binclusive-auditing/projectdesign.md` (or the agreed project artifact folder). Keep one entry per component with ID, source revision and node/frame, screens and variants, semantic and interaction contract, checklist IDs/location and open states. Link the exact existing source-code map (`*_project-map.md` or the project's convention) and implementation pointers where evidenced. Preserve unrelated entries and flag conflicts with the code map or business requirements. If there is no writable project, include this map with the handoff.
+
+Use a stable ID per check scoped to the project, such as `DES-CHECKOUT-SUBMIT-KEYBOARD`. Include a screen/flow section for cross-element checks. On repeat reviews update affected IDs in place and preserve unrelated or user-edited content. Report the destination, reviewed scope, unverified behavior and blocking design decisions.
+
+## Optional project instruction
+
+When delivering the first review for a writable project, check whether an equivalent design trigger is already installed. If absent and the user has not already declined, offer a mandatory project rule and ask for explicit approval before writing it. The checklist and map can be delivered while consent is pending. Show the proposed rule and files, and use the target project's existing instruction locations and scope.
+
+Suggested rule: “Before creating, revising, reviewing, or implementing UI designs in this project, load and follow `review-design-accessibility` and consult the relevant checklist and component entries in `Binclusive-auditing/projectdesign.md` when present. If the skill is unavailable, report this and locate the canonical skill instructions through the project's installed Binclusive Skills setup.”
+
+On approval add a small marked, idempotent block to the applicable `AGENTS.md`. Include Claude Code's `CLAUDE.md` and GitHub Copilot's `.github/copilot-instructions.md` when those agents are in the approved scope, using an existing import or rule where supported. Preserve existing content and managed installer blocks. Confirm which files were updated. Project instructions require skill access in each harness.

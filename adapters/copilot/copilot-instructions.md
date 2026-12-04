@@ -8,9 +8,11 @@ Use the canonical Agent Skills in this repository as the source of truth:
 - `skills/aftertestvalidation/SKILL.md`: Validate a reported accessibility fix in a live web, Android or iOS app from Excel, PDF, text or a Binclusive ticket.
 - `skills/audit-accessibility/SKILL.md`: Audit React, Next.js, Angular, React Native, Expo, ASP.NET, ASPX/Web Forms, WordPress themes or plugins (PHP, classic, block, hybrid, public, admin, or editor UI), SwiftUI, UIKit, native Android, Flutter, or Python accessibility from a prior Binclusive project map.
 - `skills/audit-runtime-accessibility/SKILL.md`: Audit a live web page or user-provided browser flow through a connected Chrome, external browser extension, or harness browser.
+- `skills/define-accessibility-requirements/SKILL.md`: Extract UI accessibility requirements from PRDs, business requirements documents, user stories, and acceptance criteria for product managers and business analysts.
 - `skills/fix-accessibility/SKILL.md`: Fix accessibility tasks from Binclusive accessibility-todo.md with user-guided selection and verification across supported web, WordPress theme/PHP, mobile, native, Flutter, and Python projects.
 - `skills/map-project/SKILL.md`: Map a React, Next.js, Angular, React Native, Expo, ASP.NET, ASPX/Web Forms, WordPress theme or plugin (PHP, classic, block, hybrid, public, admin, or editor UI), SwiftUI, UIKit, native Android, or Flutter codebase for accessibility auditing.
 - `skills/onboard-binclusive-cli/SKILL.md`: Configure and verify the Binclusive CLI for a project, then run either the recommended dashboard-connected CI scan or a local-only scan.
+- `skills/review-design-accessibility/SKILL.md`: Review UI designs and produce per-element accessibility checklists for developer handoff.
 - `skills/shopify-theme-audit/SKILL.md`: Audit Shopify Online Store themes for accessibility from Liquid, JSON templates, sections, snippets, assets, config, and locale files.
 <!-- generated:skills:end -->
 
